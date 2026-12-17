@@ -1,6 +1,6 @@
 # Fake News Detection
 
-A Python-based fake-news detection project that compares traditional NLP features with a BERT tokenizer pipeline.
+A Python-based fake-news detection project using traditional NLP features and machine learning.
 
 ## Overview
 
@@ -17,13 +17,10 @@ The main Python script implements an end-to-end workflow:
 7. Reports accuracy, precision, recall, F1-score, a classification report, and a confusion matrix.
 8. Supports live article testing and stores feedback for retraining.
 
-The included Jupyter notebook demonstrates the BERT preparation stage. It loads `bert-base-uncased`, cleans escaped Unicode text, and tokenizes training, validation, and test samples with padding and truncation to 128 tokens. It also prints a token-level example showing `[CLS]`, WordPiece tokens, `[SEP]`, `[PAD]`, input IDs, and the attention mask.
-
 ## Project Files
 
 - `Abhigna_Vishwanadhula_fake_news.py` - Complete fake-news classification and human-feedback workflow.
 - `Abhigna_Vishwanadhula_fake_or_real_news.csv` - Labeled fake/real news dataset.
-- `BERT_Sentiment_Analysis.ipynb` - BERT tokenizer and tokenization example.
 - `Abhigna_Vishwanadhula_feedback_book.csv` - Human-corrected article feedback used for retraining.
 - `Abhigna_Vishwanadhula_tested_articles_log.csv` - Log of articles tested through the interactive classifier.
 - `requirements.txt` - Python dependencies.
@@ -42,8 +39,6 @@ python Abhigna_Vishwanadhula_fake_news.py
 ```
 
 Enter a headline and article text when prompted. Press `q` to end the interactive session.
-
-For the BERT notebook, open `BERT_Sentiment_Analysis.ipynb` in Jupyter Notebook or JupyterLab. The notebook expects `train_ds`, `val_ds`, and `test_ds` to be available as Hugging Face Dataset objects.
 
 ## Method
 
